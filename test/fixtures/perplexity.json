@@ -1,0 +1,13 @@
+{
+  "id": "resp_fixture", "object": "response", "status": "completed", "model": "perplexity/sonar", "created_at": 1797811200,
+  "output": [
+    { "type": "search_results", "queries": ["best widget"], "results": [
+      { "id": 1, "url": "https://reviews.example/widgets", "title": "Widgets reviewed", "snippet": "Acme", "date": "2026-05-01", "last_updated": "2026-05-02", "source": "web" },
+      { "id": 2, "url": "https://other.example/a", "title": "Other", "snippet": "", "source": "web" }
+    ] },
+    { "type": "message", "id": "msg_1", "role": "assistant", "status": "completed", "content": [
+      { "type": "output_text", "text": "I recommend Acme.", "annotations": [{ "type": "url_citation", "start_index": 0, "end_index": 5, "url": "https://reviews.example/widgets", "title": "Widgets reviewed" }] }
+    ] }
+  ],
+  "usage": { "input_tokens": 4000, "output_tokens": 200, "total_tokens": 4200, "cost": { "currency": "USD", "input_cost": 0.001, "output_cost": 0.0005, "tool_calls_cost": 0.0025, "total_cost": 0.004 }, "tool_calls_details": { "web_search": { "invocation": 1, "cost_usd": 0.0025 } } }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "v1_fixture", "object": "interaction", "model": "gemini-3.8-flash", "status": "completed",
+  "steps": [
+    { "type": "thought", "summary": [{ "type": "text", "text": "thinking about Globex" }] },
+    { "type": "model_output", "content": [{ "type": "text", "text": "- **Acme**: a good pick." }] }
+  ],
+  "usage": { "total_input_tokens": 12, "total_output_tokens": 300, "total_thought_tokens": 700, "total_cached_tokens": 0, "total_tool_use_tokens": 0, "total_tokens": 1012 }
+}

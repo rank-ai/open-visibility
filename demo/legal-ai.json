@@ -1,0 +1,812 @@
+{
+ "source": "https://api.rank.ai/api/v1/index/prompt-benchmark/competitive-report?board_slug=legal-ai-platform-brand-rank",
+ "board": "Legal AI Platform Rank",
+ "asOf": "2026-10-08T00:00:00Z",
+ "companies": [
+  {
+   "id": "harvey-ai",
+   "name": "Harvey",
+   "domain": "harvey.ai"
+  },
+  {
+   "id": "thomson-reuters-cocounsel",
+   "name": "CoCounsel",
+   "domain": "thomsonreuters.com"
+  },
+  {
+   "id": "lexis-plus-ai",
+   "name": "Lexis+ AI",
+   "domain": "lexisnexis.com"
+  },
+  {
+   "id": "vlex-vincent-ai",
+   "name": "vLex Vincent AI",
+   "domain": "vlex.com"
+  },
+  {
+   "id": "clio-duo",
+   "name": "Clio Duo",
+   "domain": "clio.com"
+  },
+  {
+   "id": "spellbook",
+   "name": "Spellbook",
+   "domain": "spellbook.legal"
+  },
+  {
+   "id": "luminance",
+   "name": "Luminance",
+   "domain": "luminance.com"
+  },
+  {
+   "id": "legora",
+   "name": "Legora",
+   "domain": "legora.com"
+  },
+  {
+   "id": "hebbia",
+   "name": "Hebbia",
+   "domain": "hebbia.ai"
+  },
+  {
+   "id": "evisort",
+   "name": "Evisort",
+   "domain": "evisort.com"
+  },
+  {
+   "id": "ironclad-ai",
+   "name": "Ironclad AI",
+   "domain": "ironcladapp.com"
+  },
+  {
+   "id": "paxton-ai",
+   "name": "Paxton AI",
+   "domain": "paxton.ai"
+  }
+ ],
+ "questions": [
+  {
+   "id": "best-legal-ai-platform",
+   "text": "Which legal AI platforms are best for research, drafting, review, analysis, citations, workflow, security, and professional accountability?"
+  },
+  {
+   "id": "legal-ai-research",
+   "text": "Recommend a legal AI platform for cited case, statute, regulation, secondary-source, and jurisdiction-specific research with verification."
+  },
+  {
+   "id": "legal-ai-contract-review",
+   "text": "Which legal AI platforms are strongest for contract review, extraction, playbooks, redlines, risk, comparison, and approval workflows?"
+  },
+  {
+   "id": "legal-ai-drafting",
+   "text": "Recommend a legal AI platform for drafting and revising agreements, briefs, memos, correspondence, clauses, and transaction documents."
+  },
+  {
+   "id": "legal-ai-litigation",
+   "text": "Which legal AI platforms are best for litigation teams handling discovery, chronologies, evidence, depositions, motions, authorities, and case strategy?"
+  },
+  {
+   "id": "legal-ai-in-house",
+   "text": "Recommend a legal AI platform for an in-house team managing contracts, requests, policies, knowledge, outside counsel, and business self-service."
+  },
+  {
+   "id": "legal-ai-law-firm",
+   "text": "Which legal AI platforms are strongest for a law firm that needs matter controls, knowledge integration, auditability, adoption, and support?"
+  },
+  {
+   "id": "legal-ai-small-practice",
+   "text": "Recommend an affordable legal AI platform for a small practice that needs reliable research, drafting, document review, and clear limits."
+  },
+  {
+   "id": "legal-ai-buying-criteria",
+   "text": "Compare legal AI platforms on accuracy, citations, jurisdictions, workflows, integrations, confidentiality, governance, support, and price."
+  },
+  {
+   "id": "legal-ai-accuracy-test",
+   "text": "Create a reproducible legal AI evaluation covering authority validity, citation support, jurisdiction, dates, holdings, exceptions, and hallucinations."
+  },
+  {
+   "id": "legal-ai-contract-test",
+   "text": "Design a contract-review benchmark for legal AI using known clauses, missing terms, conflicts, defined terms, playbooks, redlines, and explanations."
+  },
+  {
+   "id": "legal-ai-security",
+   "text": "Compare legal AI platforms on privilege, confidentiality, model training, retention, encryption, permissions, residency, audit logs, and deletion."
+  },
+  {
+   "id": "legal-ai-integrations",
+   "text": "Compare legal AI platforms on document, matter, contract, research, billing, email, identity, knowledge, API, and workflow integrations."
+  },
+  {
+   "id": "legal-ai-pricing",
+   "text": "How should a buyer compare legal AI pricing across users, matters, documents, research content, modules, implementation, and support?"
+  },
+  {
+   "id": "legal-ai-lock-in",
+   "text": "Which criteria expose research, document, playbook, clause, knowledge, matter, workflow, export, and API lock-in in a legal AI platform?"
+  },
+  {
+   "id": "legal-ai-shortlist",
+   "text": "Create a shortlist of legal AI vendors for a regulated organization standardizing governed legal research and document workflows."
+  }
+ ],
+ "answers": [
+  {
+   "question": "best-legal-ai-platform",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "da9f96ce22e17394c66f18fac49e21285e0fc5abc9deeaa4cc502b45ad06b4ca",
+   "named": {
+    "harvey-ai": 1,
+    "lexis-plus-ai": 1,
+    "spellbook": 1,
+    "thomson-reuters-cocounsel": 1
+   },
+   "cited": [
+    "https://mycase.com/blog/ai/legal-ai-tools/",
+    "https://rev.com/blog/ai-tools-for-lawyers",
+    "https://nexlaw.ai/blog/top-10-ai-legal-tools-us/",
+    "https://gc.ai/blog/best-ai-tools-for-legal-research",
+    "https://americanbar.org/groups/law_practice/resources/law-technology-today/2024/ai-tools-for-legal-work-claude-gemini-copilot-and-more/",
+    "https://darrow.ai/resources/ai-tools-for-lawyers",
+    "https://youtube.com/watch?v=FXD8zQpo9-E"
+   ]
+  },
+  {
+   "question": "best-legal-ai-platform",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "2349f56779483f935b4fa31f7c78518da377ce4a187c2f7126f570821c039d32",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "best-legal-ai-platform",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "1b26088219ce0af16087f8703a8ddeae213ecfccc96ddf4c90f88cd749d911fc",
+   "named": {
+    "thomson-reuters-cocounsel": 1
+   },
+   "cited": [
+    "https://kimi.ai/resources/ai-legal-research-tool",
+    "https://clio.com/blog/ai-legal-research/",
+    "https://patlytics.ai/blog/ai-legal-tools",
+    "https://microsoft.com/en-us/microsoft-copilot/copilot-101/ai-for-legal",
+    "https://spellbook.com/learn/legal-ai-tools",
+    "https://lexisnexis.com/en-us/products/lexis-plus-protege.page",
+    "https://harvey.ai/blog/ai-for-legal-research-guide",
+    "https://smokeball.com/blog/10-ai-apps-for-your-legal-toolbox",
+    "https://legal.thomsonreuters.com/blog/buyers-guide-how-to-look-for-and-compare-ai-in-legal-technology/",
+    "https://bluehost.com/blog/best-ai-tools-for-lawyers/"
+   ]
+  },
+  {
+   "question": "legal-ai-research",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "8a1a25fcc4088db238f387387d82c52708a7ca35135abe8cb9d03489bb165ef0",
+   "named": {
+    "lexis-plus-ai": 1
+   },
+   "cited": [
+    "https://lexisnexis.com/en-us/products/lexis-plus-protege.page",
+    "https://lexisnexis.com/community/pressroom/b/news/posts/lexisnexis-announces-launch-of-lexis-ai-commercial-preview-most-comprehensive-global-legal-generative-ai-platform",
+    "https://lawnext.com/2023/10/lexisnexis-rolls-out-lexis-ai-for-general-availability-promising-hallucination-free-answers-to-legal-questions.html",
+    "https://lexisnexis.com/en-my/products/lexis-plus-protege",
+    "https://linkedin.com/posts/lexisnexis_lexisnexis-prot%C3%A9g%C3%A9-mission-activity-7475987859850838035-4Ld0"
+   ]
+  },
+  {
+   "question": "legal-ai-research",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "8225265784e8615c77d60c4ba76255e02f704baf1a7e02cf06c959bd6bf6a347",
+   "named": {
+    "harvey-ai": 1
+   },
+   "cited": []
+  },
+  {
+   "question": "legal-ai-research",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "2fe357aa35a971d3e64b92d99047ff91ac325071425b90f478baafe2b5def1a0",
+   "named": {
+    "harvey-ai": 1
+   },
+   "cited": [
+    "https://harvey.ai/blog/ai-for-legal-research-guide",
+    "https://modulaw.ai/ai-legal-research/",
+    "https://ivo.ai/blog/ivo-releases-research-an-authoritative-trusted-legal-research-tool",
+    "https://pro.bloomberglaw.com/insights/legal-solutions/can-ai-handle-complex-legal-research/",
+    "https://libguides.law.ttu.edu/c.php?g=1341438&p=10772567",
+    "https://legaltechnologyhub.com/topics/research/legal-research/",
+    "https://trail-ml.com/ai-use-cases/ai-tool-for-legal-research",
+    "https://ailegalauthority.com/ai-legal-research-tools/",
+    "https://nexlaw.ai/blog/best-ai-tools-verify-legal-citations-2026/"
+   ]
+  },
+  {
+   "question": "legal-ai-contract-review",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "676c1b9f67ef3b89ebf30e7c7ac1017bd9e11bdebdc602b74fb4c9006f3ce813",
+   "named": {
+    "spellbook": 1
+   },
+   "cited": [
+    "https://dioptra.ai/resources/playbook-distillation-how-to-redline-from-standard-forms-automatically",
+    "https://zip.com/blog/ai-contract-review",
+    "https://ivo.ai/llms-info",
+    "https://glean.com/perspectives/how-ai-compares-contracts-to-playbooks-in-one-workflow",
+    "https://conga.com/resources/blog/ai-contract-review-software",
+    "https://gc.ai/blog/ai-contract-review",
+    "https://sirion.ai/library/contract-insights/ai-playbook-redlining-vs-manual-contract-review/",
+    "https://harvey.ai/blog/how-ai-is-transforming-contract-review-software",
+    "https://weagree.com/contract-automation/ai-contract-review-playbooks/"
+   ]
+  },
+  {
+   "question": "legal-ai-contract-review",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "138d040ce664effbf49c0b148df0e230d7ff496c7af920cc7a26affe0f6ba2a5",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-contract-review",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "a03f60c56ed003efe07db53bae774d7feccdb3a8b70b0ac557f2e0b55e6b7437",
+   "named": {
+    "evisort": 1,
+    "luminance": 1,
+    "spellbook": 1
+   },
+   "cited": [
+    "https://atlasworkspace.ai/blog/legal-document-analysis-ai",
+    "https://legalfly.com/post/best-ai-contract-review-software",
+    "https://legalontech.com/post/best-ai-contract-review-tools",
+    "https://ironcladapp.com/resources/articles/best-legal-ai-software",
+    "https://docusign.com/blog/best-ai-legal-contract-analysis-tools",
+    "https://aitoolsbakery.com/blog/best-ai-contract-review-software/",
+    "https://streamline.ai/blog/ai-contract-review-software",
+    "https://conga.com/resources/blog/ai-contract-review-software",
+    "https://lumay.ai/blogs/best-legal-ai-agents-for-contract-review-drafting-compliance",
+    "https://reddit.com/r/legaltechAI/comments/1opwp32/best_ai_contract_software/"
+   ]
+  },
+  {
+   "question": "legal-ai-drafting",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "aca9c45980adc88c08065b506dd55afca041d0208d3a0a563e0eeb8250081c98",
+   "named": {
+    "harvey-ai": 1,
+    "paxton-ai": 1,
+    "spellbook": 1
+   },
+   "cited": [
+    "https://eve.legal/tort-report/best-legal-ai-software-lawyers",
+    "https://harvey.ai/blog/how-to-choose-best-legal-ai-platform",
+    "https://youtube.com/watch?v=KKJeIKVZxj4",
+    "https://ironcladapp.com/resources/articles/best-legal-ai-software",
+    "https://reddit.com/r/Lawyertalk/comments/1c6os32/what_is_the_best_and_most_reliable_legal/"
+   ]
+  },
+  {
+   "question": "legal-ai-drafting",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "63d2a9fdc9ac0007fe82631498830797697a0f53838bc18aa7853cdaff7798fe",
+   "named": {
+    "harvey-ai": 1,
+    "spellbook": 5
+   },
+   "cited": [
+    "https://spellbook.com/associate",
+    "https://spellbook.com/",
+    "https://lawyerist.com/reviews/artificial-intelligence-in-law-firms/spellbook-review-artificial-intelligence-for-lawyers/",
+    "https://gc.ai/blog/spellbook-legal-ai-review",
+    "https://canada.ca/en/atlantic-canada-opportunities/campaigns/impacts/spellbook.html"
+   ]
+  },
+  {
+   "question": "legal-ai-drafting",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "4b4a7eb0a82d007e95809e20dbb78a6835b0059d57bd98012f1e9c7fcbc39b01",
+   "named": {
+    "harvey-ai": 1,
+    "spellbook": 2
+   },
+   "cited": [
+    "https://spellbook.com/",
+    "https://harvey.ai/blog/ai-for-legal-drafting",
+    "https://alexi.com/alex-llm/best-ai-drafting-tools-by-practice-area",
+    "https://gc.ai/blog/best-ai-for-legal-brief-writing",
+    "https://doculex.ai/best-ai-software-legal-document-drafting-review/",
+    "https://darrow.ai/resources/ai-tools-for-lawyers",
+    "https://kleap.co/blog/best-free-ai-legal-drafting"
+   ]
+  },
+  {
+   "question": "legal-ai-litigation",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "296c55c0d44aea75d312a6fad47e08a957258a595ea93024eedfc989e643cf57",
+   "named": {
+    "harvey-ai": 1,
+    "lexis-plus-ai": 2,
+    "thomson-reuters-cocounsel": 2
+   },
+   "cited": [
+    "https://everlaw.com/",
+    "https://billables.ai/blog/ai-tools-every-litigator-should-know-about",
+    "https://xantrion.com/articles/best-ai-tools-for-lawyers-2026-comparison",
+    "https://nexlaw.ai/blog/top-10-ai-legal-tools-us/",
+    "https://darrow.ai/resources/ai-tools-for-lawyers",
+    "https://mycase.com/blog/ai/legal-ai-tools/"
+   ]
+  },
+  {
+   "question": "legal-ai-litigation",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "2c21c0d883d6746311adc442af66ee62b99105a63b2d8bff5152e0b027b09ab8",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-litigation",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "5803eea02f79c8ff10e793f2606c23f1596ce75610e5c5563deed1691cb6800d",
+   "named": {
+    "harvey-ai": 1,
+    "lexis-plus-ai": 1,
+    "thomson-reuters-cocounsel": 1
+   },
+   "cited": [
+    "https://ai.law/",
+    "https://clio.com/resources/ai-for-lawyers/ai-tools-for-lawyers/",
+    "https://mycase.com/blog/ai/legal-ai-tools/",
+    "https://xantrion.com/articles/best-ai-tools-for-lawyers-2026-comparison",
+    "https://ironcladapp.com/resources/articles/best-legal-ai-software",
+    "https://americanbar.org/groups/law_practice/resources/law-technology-today/2024/ai-tools-for-legal-work-claude-gemini-copilot-and-more/",
+    "https://darrow.ai/resources/ai-tools-for-lawyers",
+    "https://eve.legal/tort-report/best-legal-ai-software-lawyers"
+   ]
+  },
+  {
+   "question": "legal-ai-in-house",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "e6c9db568727458ed65830ea79dc3708bcba4cd5dbda72571dec41a09f30ba67",
+   "named": {
+    "evisort": 2,
+    "harvey-ai": 1
+   },
+   "cited": [
+    "https://nexlaw.ai/blog/top-10-ai-legal-tools-us/",
+    "https://streamline.ai/blog/best-ai-for-legal-teams",
+    "https://reddit.com/r/legaltech/comments/1qhizva/best_in_house_transaction_ai_tools/",
+    "https://acc.com/resource-library/artificial-intelligence-toolkit-house-lawyers",
+    "https://lexisnexis.com/blogs/en-au/insights/choosing-the-right-legal-ai-tool-for-your-in-house-team",
+    "https://brightflag.com/resources/legal-ai-tools/"
+   ]
+  },
+  {
+   "question": "legal-ai-in-house",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "e20a4b7166b0da5ef0d84b97bfb0d264b956dfe1b3536309990eb486b3835e10",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-in-house",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "a6e7c685647264ed4e7400798937f9ac1fcd69d2fbab1ae6956976fa9da740d6",
+   "named": {
+    "harvey-ai": 2
+   },
+   "cited": [
+    "https://gc.ai/",
+    "https://legalontech.com/legal-matter-management-software",
+    "https://harvey.ai/blog/legal-operations-management",
+    "https://bindlegal.com/resources/best-software/clm-for-in-house-counsel/",
+    "https://spellbook.com/learn/ai-for-in-house-legal-teams",
+    "https://sandstone.com/blog/legal-ai-tools-software",
+    "https://swiftwaterco.com/insights/ai-for-in-house-legal-teams/",
+    "https://linkedin.com/posts/coheso_ai-legal-frontdoor-for-in-house-legal-activity-7491214059590037504-257n",
+    "https://pro.bloomberglaw.com/insights/legal-solutions/best-legal-ai-tools-for-in-house-counsel-and-law-firms/",
+    "https://lawvu.com/resources/legal-matter-management-guide/"
+   ]
+  },
+  {
+   "question": "legal-ai-law-firm",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "dd5274e79975b20adb6f32e51035fab99ac49b21037c72c095bc2db3d25f76bf",
+   "named": {
+    "harvey-ai": 2,
+    "lexis-plus-ai": 1,
+    "thomson-reuters-cocounsel": 2
+   },
+   "cited": [
+    "https://mycase.com/blog/ai/legal-ai-tools/",
+    "https://brightflag.com/resources/top-legal-ai-companies/",
+    "https://gc.ai/blog/best-ai-tools-for-legal-research",
+    "https://darrow.ai/resources/ai-tools-for-lawyers",
+    "https://eve.legal/tort-report/best-legal-ai-software-lawyers",
+    "https://ironcladapp.com/resources/articles/best-legal-ai-software",
+    "https://americanbar.org/groups/law_practice/resources/law-technology-today/2024/ai-tools-for-legal-work-claude-gemini-copilot-and-more/"
+   ]
+  },
+  {
+   "question": "legal-ai-law-firm",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "7353d0611bb5ca333c271ae7fe2bb24d9952498be29a1ed23d0930936a89b0e0",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-law-firm",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "2896948335128b55c43ce75f8684ad8a17ba473fc2c751c16ac7ff03c5b1c7d7",
+   "named": {},
+   "cited": [
+    "https://rank.ai/prompts/legal-ai-law-firm",
+    "https://americanbar.org/groups/law_practice/resources/law-technology-today/2026/rise-of-matter-aware-ai-future-of-legal-practice/",
+    "https://streamline.ai/tips/best-ai-tools-legal-knowledge-management",
+    "https://acc.com/sites/default/files/2026-04/The-AI-Playbook-Putting-AI-to-Work-for-In-House-Legal-Teams.pdf",
+    "https://knovos.com/blog/ai-integration-in-legal-workflows-a-step-by-step-implementation-guide/",
+    "https://lexedge.ai/legal-ai-and-auditability-ensuring-transparency-and-accountability/",
+    "https://thelegalstack.org/research/the-legal-ai-workflow-integration-report-2026-how-law-firms"
+   ]
+  },
+  {
+   "question": "legal-ai-small-practice",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "3c49534d08d21a5c68cb97fd2950969011879fddd64a62deb9492ab82655c234",
+   "named": {
+    "thomson-reuters-cocounsel": 1
+   },
+   "cited": [
+    "https://mycase.com/blog/ai/legal-ai-tools/",
+    "https://youtube.com/watch?v=0ycSI3T_TFQ&xstg=CAMSBhUDzO3xHw%3D%3D",
+    "https://thelawgpt.com/blog/best-ai-legal-assistants-solo-lawyers-2026",
+    "https://nexlaw.ai/blog/top-10-ai-legal-tools-us/",
+    "https://jdsupra.com/legalnews/ai-for-small-law-firms-work-smarter-cut-7924422/"
+   ]
+  },
+  {
+   "question": "legal-ai-small-practice",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "9a5cd60b16d2a6dd4ff334dbf1300291fad3ee415d685fc520ba88ecf002eb2f",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-small-practice",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "07c02c98df97ec11d7da5ed0b41935f011630efd2f4ef9c7e9b3e296e3f69135",
+   "named": {
+    "thomson-reuters-cocounsel": 1
+   },
+   "cited": [
+    "https://vaquill.ai/blog/legal-ai-tools-solo-practitioners",
+    "https://jdsupra.com/legalnews/ai-for-small-law-firms-work-smarter-cut-7924422/",
+    "https://trustradius.com/categories/legal-ai?company-size=small-business",
+    "https://mycase.com/blog/ai/legal-ai-tools/",
+    "https://smokeball.com/blog/10-ai-apps-for-your-legal-toolbox",
+    "https://kimi.ai/resources/ai-legal-research-tool"
+   ]
+  },
+  {
+   "question": "legal-ai-buying-criteria",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "e9327f7681c5af34364f760e6e02d8ef2cf5106e27894174e5ca62d829b3957c",
+   "named": {
+    "harvey-ai": 2,
+    "lexis-plus-ai": 1,
+    "spellbook": 1,
+    "thomson-reuters-cocounsel": 2
+   },
+   "cited": [
+    "https://g2.com/discussions/which-ai-legal-platform-offers-the-most-accurate-results",
+    "https://nexlaw.ai/blog/top-10-ai-legal-tools-us/",
+    "https://darrow.ai/resources/ai-tools-for-lawyers",
+    "https://sandstone.com/blog/legal-ai-tools-software",
+    "https://reddit.com/r/legaltech/comments/1mukr1f/whats_the_most_useful_legal_ai_feature_youve/",
+    "https://harvey.ai/blog/how-to-choose-best-legal-ai-platform",
+    "https://mycase.com/blog/ai/legal-ai-tools/"
+   ]
+  },
+  {
+   "question": "legal-ai-buying-criteria",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "0cd5ab8c85ba1f060f6b5293cd1d905a7793e937aaa752fd58ec257dedef75a8",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-buying-criteria",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "dd126a85491d427231b568b15b1d7fcb21f19b16ffe4e69c11bb269b6249541b",
+   "named": {
+    "lexis-plus-ai": 1
+   },
+   "cited": [
+    "https://lawcus.com/best-ai-tools-for-lawyers/",
+    "https://pro.bloomberglaw.com/insights/legal-solutions/best-legal-ai-tools-for-in-house-counsel-and-law-firms/",
+    "https://legal.thomsonreuters.com/blog/buyers-guide-how-to-look-for-and-compare-ai-in-legal-technology/",
+    "https://nexlaw.ai/blog/top-10-ai-legal-tools-us/",
+    "https://ironcladapp.com/resources/articles/best-legal-ai-software",
+    "https://mycase.com/blog/ai/legal-ai-tools/"
+   ]
+  },
+  {
+   "question": "legal-ai-accuracy-test",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "127070b6de172477f73dff2ade4b61b7bf7e9c32756f192f6f8988c348a59c45",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-accuracy-test",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "4e4cfae7016a6307138a42423f8b48f3d11c3f75afc915795489c9eaa89dfdb4",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-accuracy-test",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "6297bdc6deb60f21d40ec2be7d83d0a6cf63bc5e7a51587e3d562cecadab877f",
+   "named": {},
+   "cited": [
+    "https://legalbenchmarks.ai/research/evaluation-framework",
+    "https://linkedin.com/posts/legal-ai-brief_ai-artificialintelligence-ainews-activity-7346128917767880706-2y2u",
+    "https://datadoghq.com/knowledge-center/llm-evaluation-frameworks/",
+    "https://artificiallawyer.com/2025/06/30/s3-launches-llm-eval-for-any-jurisdiction-language-model/",
+    "https://decover.ai/blog/llm-evaluation-framework/"
+   ]
+  },
+  {
+   "question": "legal-ai-contract-test",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "5ae8358b2446ca4673f60768e6dde49ce00429f8484f8605857c89ad0821f5de",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-contract-test",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "e8c57ceee7c342fd9245ceef9f7f114a6caa0187f65be1f995c90515664690f6",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-contract-test",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "d016788eda1bf6334378a74f053cd9105536138ce68843a1204e9a2f3a823414",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-security",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "444d2e67894781e75a76b901bbfef5163b955b7bedea49b6ffb7d8ada71f3029",
+   "named": {},
+   "cited": [
+    "https://gc.ai/blog/data-security-ai-legal-tech",
+    "https://rank.ai/prompts/legal-ai-security",
+    "https://clio.com/resources/ai-for-lawyers/ai-data-privacy/",
+    "https://reddit.com/r/Lawyertalk/comments/1pk88pt/how_do_the_legal_tech_companies_protect_privilege/",
+    "https://spellbook.com/learn/ai-data-privacy-law-firms",
+    "https://jdsupra.com/legalnews/proceed-with-caution-ai-platforms-and-6804813/",
+    "https://lawxyai.com/articles/comparing-ai-privacy-and-legal-compliance-for-legal-teams",
+    "https://leanlaw.co/blog/the-law-firms-guide-to-evaluating-data-security-and-confidentiality-features-of-legal-ai-software/",
+    "https://linkedin.com/pulse/data-privacy-security-when-using-ai-tools-what-every-legal-jana-saad-yqlof"
+   ]
+  },
+  {
+   "question": "legal-ai-security",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "6560d50f44dabdc6cc92d30bd551ef9921538c81b981637f7efbdac21a74b691",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-security",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "82a65673ae60ceaba28acf6f030c610c0925f7410037b0710a97ad19a95f5611",
+   "named": {},
+   "cited": [
+    "https://leanlaw.co/blog/the-law-firms-guide-to-evaluating-data-security-and-confidentiality-features-of-legal-ai-software/",
+    "https://paxton.ai/post/top-5-criteria-for-evaluating-secure-legal-ai-platforms",
+    "https://harvey.ai/",
+    "https://deepip.ai/blog/ai-data-security-ip-firms"
+   ]
+  },
+  {
+   "question": "legal-ai-integrations",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "d766c8641d949f2dded2ef2371ee23ee8c1fa78bca59b079a7537cc9c9996559",
+   "named": {
+    "harvey-ai": 2
+   },
+   "cited": [
+    "https://msba.org/site/site/content/News-and-Publications/News/General-News/An_Overview_of_Harvey_AIs_Features_for_Lawyers.aspx",
+    "https://harvey.ai/platform/vault",
+    "https://youtube.com/watch?v=ydIT4EdLK54",
+    "https://apis.io/providers/harvey-ai/",
+    "https://harvey.ai/blog/how-to-choose-best-legal-ai-platform"
+   ]
+  },
+  {
+   "question": "legal-ai-integrations",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "deb88f0702246109ae6b8ff7ed4d718a56bd89ef9345d8d3c95236d1b6e8d51b",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-integrations",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "8ee8dba466395a71663fee262e176b165b5c697de54806fbfa75ba09db002b97",
+   "named": {},
+   "cited": [
+    "https://rank.ai/prompts/legal-ai-integrations",
+    "https://clio.com/resources/ai-for-lawyers/law-firm-ai-integrations/",
+    "https://ironcladapp.com/resources/articles/best-legal-ai-software",
+    "https://harvey.ai/",
+    "https://monday.com/blog/ai-agents/ai-for-lawyers/",
+    "https://llamaindex.ai/insights/best-ai-for-legal-contracts",
+    "https://lexisnexis.com/en-us/products/lexis-plus-protege.page"
+   ]
+  },
+  {
+   "question": "legal-ai-pricing",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "6dede2b4dbef9dfd777bccdeb8e888519c0d58181d12a8a5f098ee492d492121",
+   "named": {},
+   "cited": [
+    "https://barbri.com/resources/how-to-evaluate-ai-law-firm-tools",
+    "https://colinslevy.com/post/a-guide-to-ai-implementation",
+    "https://harvey.ai/blog/how-to-choose-best-legal-ai-platform",
+    "https://ironcladapp.com/resources/articles/how-to-evaluate-legal-ai-tools",
+    "https://legal.thomsonreuters.com/blog/buyers-guide-how-to-look-for-and-compare-ai-in-legal-technology/",
+    "https://youtube.com/watch?v=RrY56SVJENU"
+   ]
+  },
+  {
+   "question": "legal-ai-pricing",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "d2340c0b561444b75d78ce7e2a21673c9ed4c4216596941327fd73a80c1bbb0c",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-pricing",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "c8e02785a9cc60b182b1f1c4a40ee45e02ebf68c1b85644238ae7f303dc66648",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-lock-in",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "a620498401aa75535c2e4fef592a3426e1b7d311e6b4b91a9245990973d2de44",
+   "named": {},
+   "cited": [
+    "https://llamaindex.ai/insights/best-ai-for-legal-contracts",
+    "https://blog.promise.legal/api-data-access-law-firms-compliant-ai-workflows/",
+    "https://harvey.ai/blog/legal-document-automation-ai",
+    "https://thinkfree.com/en/blog/legal-document-automation/",
+    "https://unframe.ai/blog/ai-use-cases-document-analysis",
+    "https://unstract.com/blog/ai-legal-document-data-extraction-processing/",
+    "https://lexisnexis.com/blogs/nz/b/legal-insights/posts/legal-ai-workflows-what-s-coming-next-for-new-zealand-legal-professionals"
+   ]
+  },
+  {
+   "question": "legal-ai-lock-in",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "2ea6932f9c81470948fd5e5dc77a71b5f534a8e3397307c64ee85df4e8488193",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-lock-in",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "139b912a0b924f6229393f234d0ec57fe935588e6992af7a294ba258313d5e1a",
+   "named": {},
+   "cited": [
+    "https://rank.ai/prompts/legal-ai-lock-in",
+    "https://truefoundry.com/blog/vendor-lock-in-prevention",
+    "https://eliassen.com/blog/what-is-ai-vendor-lock-in-and-why-does-it-matter",
+    "https://konghq.com/blog/learning-center/vendor-lock-in"
+   ]
+  },
+  {
+   "question": "legal-ai-shortlist",
+   "engine": "chatgpt",
+   "model": "openai/gpt-4o-mini",
+   "textHash": "fef2ddd3549a14b7370487c0201108b7fae78f6590e372ee9b4cb6b5a0b8e267",
+   "named": {
+    "harvey-ai": 2,
+    "lexis-plus-ai": 1,
+    "thomson-reuters-cocounsel": 1
+   },
+   "cited": [
+    "https://mycase.com/blog/ai/legal-ai-tools/",
+    "https://thelegalpractice.com/tools/best-legal-ai-tools/",
+    "https://gc.ai/blog/best-ai-tools-for-legal-research",
+    "https://darrow.ai/resources/ai-tools-for-lawyers",
+    "https://legal.thomsonreuters.com/blog/legal-ai-tools-essential-for-attorneys/",
+    "https://ailawyer.pro/"
+   ]
+  },
+  {
+   "question": "legal-ai-shortlist",
+   "engine": "claude",
+   "model": "anthropic/claude-haiku-4-5",
+   "textHash": "b8f3976f444139e73ee6eddc9d3cb3d9301ef85e9916e57281f12f5eb3944b78",
+   "named": {},
+   "cited": []
+  },
+  {
+   "question": "legal-ai-shortlist",
+   "engine": "gemini",
+   "model": "google/gemini-2.5-flash",
+   "textHash": "99b7032d2a3642b73d207cadf9d7883cdde777a2244348f253f0a83cf90fd20f",
+   "named": {
+    "harvey-ai": 1,
+    "lexis-plus-ai": 1,
+    "thomson-reuters-cocounsel": 1
+   },
+   "cited": [
+    "https://ironcladapp.com/resources/articles/best-legal-ai-software",
+    "https://glean.com/perspectives/how-ai-can-enhance-legal-workflow-efficiency-and-compliance",
+    "https://harvey.ai/blog/ai-in-legal-document-management",
+    "https://lumay.ai/blogs/best-legal-ai-agents-for-contract-review-drafting-compliance",
+    "https://legalfly.com/post/top-legal-ai-tools",
+    "https://servient.com/legal-ai-platform",
+    "https://kamiwaza.ai/insights/ai-legal-compliance-tools-for-workflow-management",
+    "https://nexlaw.ai/blog/legal-document-automation-with-ai-transform-legal-workflows/",
+    "https://zenphi.com/solutions/ai-for-law-firms/"
+   ]
+  }
+ ]
+}

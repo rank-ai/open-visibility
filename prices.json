@@ -1,0 +1,64 @@
+{
+  "about": "List prices in US dollars, copied by hand from each provider's public pricing page on the date below. Token prices are per million tokens; a search price is for one search. Providers change prices without telling this file: check the links, edit the numbers, and change the date.",
+  "checked": "2026-12-21",
+  "models": [
+    {
+      "model": "gpt-6.2-sol",
+      "input": 2,
+      "output": 10,
+      "search": 0.01,
+      "source": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "input": 2,
+      "output": 10,
+      "search": 0.01,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "input": 0.1,
+      "output": 0.5,
+      "search": 0.01,
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "until": "2026-12-31",
+      "input": 0.75,
+      "output": 3.75,
+      "search": 0,
+      "source": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "from": "2027-01-01",
+      "input": 1.5,
+      "output": 7.5,
+      "search": 0,
+      "source": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "model": "perplexity/sonar",
+      "input": 0.25,
+      "output": 2.5,
+      "search": 0.0025,
+      "source": "https://docs.perplexity.ai/docs/agent-api/models.md"
+    }
+  ],
+  "aboutTypical": "What one answer usually uses. These are our guesses, not published figures. Once you have five answers from a model, the estimate uses your own average instead.",
+  "typical": {
+    "chatgpt": { "input": 15000, "output": 1500, "searches": 2 },
+    "claude": { "input": 25000, "output": 1800, "searches": 2 },
+    "gemini": { "input": 50, "output": 2500, "searches": 0 },
+    "perplexity": { "input": 6000, "output": 700, "searches": 1 }
+  },
+  "aboutMost": "The most input one call could plausibly use, held back from the spending cap while the call is in flight. OpenAI documents a 128,000 token limit for search. The others are cautious guesses.",
+  "mostInput": {
+    "chatgpt": 128000,
+    "claude": 128000,
+    "gemini": 1000,
+    "perplexity": 40000
+  }
+}

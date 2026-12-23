@@ -1,0 +1,20 @@
+#!/usr/bin/env node
+/*
+ * The one entry point: ./visibility init | ask | report | serve | mcp
+ * Node runs the TypeScript in src/ directly, so there is no build step.
+ */
+const [major, minor] = process.versions.node.split(".").map(Number);
+if (major < 22 || (major === 22 && minor < 18)) {
+  console.error(`Open Visibility needs Node 22.18 or later. This is Node ${process.versions.node}.`);
+  process.exit(1);
+}
+
+// Node still marks its built-in SQLite and TypeScript support as experimental and prints a notice for each.
+const emitWarning = process.emitWarning.bind(process);
+process.emitWarning = (warning, ...rest) => {
+  const type = typeof rest[0] === "string" ? rest[0] : rest[0]?.type;
+  if (type !== "ExperimentalWarning") emitWarning(warning, ...rest);
+};
+
+const { main } = await import("./src/cli.ts");
+process.exitCode = await main(process.argv.slice(2));

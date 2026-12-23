@@ -1,0 +1,12 @@
+{
+  "id": "resp_fixture", "object": "response", "status": "completed", "error": null, "incomplete_details": null, "model": "gpt-6.2-sol",
+  "output": [
+    { "type": "reasoning", "id": "rs_1", "summary": [] },
+    { "type": "web_search_call", "id": "ws_1", "status": "completed", "action": { "type": "search", "queries": ["best widget"], "sources": [{ "type": "url", "url": "https://reviews.example/widgets?utm_source=openai" }, { "type": "url", "url": "https://other.example/a" }] } },
+    { "type": "web_search_call", "id": "ws_2", "status": "completed", "action": { "type": "open_page", "url": "https://reviews.example/widgets" } },
+    { "type": "message", "id": "msg_1", "status": "completed", "role": "assistant", "content": [
+      { "type": "output_text", "text": "1. **Acme** is a good pick.", "annotations": [{ "type": "url_citation", "start_index": 0, "end_index": 10, "url": "https://reviews.example/widgets?utm_source=openai", "title": "Widgets reviewed" }] }
+    ] }
+  ],
+  "usage": { "input_tokens": 9000, "input_tokens_details": { "cached_tokens": 0 }, "output_tokens": 1000, "output_tokens_details": { "reasoning_tokens": 600 }, "total_tokens": 10000 }
+}

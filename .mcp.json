@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "visibility": { "command": "node", "args": ["visibility", "mcp"] }
+  }
+}

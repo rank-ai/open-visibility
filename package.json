@@ -1,0 +1,26 @@
+{
+  "name": "open-visibility",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Get your company named when customers ask ChatGPT, Claude, Gemini and Perplexity.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://www.rank.ai",
+  "repository": { "type": "git", "url": "git+https://github.com/rank-ai/open-visibility.git" },
+  "engines": { "node": ">=22.18" },
+  "bin": { "visibility": "./visibility" },
+  "scripts": {
+    "start": "node visibility serve",
+    "init": "node visibility init",
+    "ask": "node visibility ask",
+    "report": "node visibility report",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.ts\"",
+    "typecheck": "tsc",
+    "demo:fetch": "node scripts/fetch-demo.mjs",
+    "shot": "node scripts/shot.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "6.0.3"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+# Your answers and your config stay on your machine.
+data/
+visibility.jsonc
+.env
+.env.*
+
+# The commands for Claude Code belong to the tool, whatever a parent folder ignores.
+!.claude/
